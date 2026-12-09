@@ -163,6 +163,8 @@ def build_parser() -> argparse.ArgumentParser:
     an.add_argument("--hash-stability", action="store_true",
                     help="Flag draws with unstable RTX Remix geometry hashes")
     an.add_argument("--vtx-formats", action="store_true", help="Group draws by vertex declaration")
+    an.add_argument("--draw-routes", action="store_true",
+                    help="Group draw routing by pass, shaders, vertex input, and constant writers")
     an.add_argument("--redundant", action="store_true", help="Find redundant state-set calls")
     an.add_argument("--texture-freq", action="store_true", help="Texture binding frequency")
     an.add_argument("--const-provenance", action="store_true",
